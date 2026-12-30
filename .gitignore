@@ -1,0 +1,16 @@
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# Never commit copyright originals or contest attachments
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xlsx
+*.zip
+*.rar
